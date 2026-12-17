@@ -99,10 +99,10 @@ Students who scored 80 or above:
 ## Screenshots
 
 ### Task 1 Output
-![Task 1 Output](screenshots/task1.png)
+![Task 1 Output](Output/Task-1_output.png)
 
 ### Task 2 Output
-![Task 2 Output](screenshots/task2.png)
+![Task 2 Output](Output/Task-2_output.png)
 
 ## Notes
 
